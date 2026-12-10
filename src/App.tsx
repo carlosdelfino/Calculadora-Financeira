@@ -12,6 +12,7 @@ import type { TapeEntry } from './domain/calculator/model/types';
 import { FormulaRepository } from './domain/formulas/FormulaRepository';
 import type { FinancialFormula } from './domain/formulas/model';
 import { LoggerFactory } from './shared/logging/Logger';
+import { AdBanner } from './ui/components/ads/AdBanner';
 import { Calculator } from './ui/components/calculator/Calculator';
 import { FormulaEditor } from './ui/components/editor/FormulaEditor';
 import { FormulaPanel } from './ui/components/formulas/FormulaPanel';
@@ -131,6 +132,7 @@ export default function App() {
         </div>
         <FormulaPanel formula={formula} playing={playing} onTransport={transport} onPlay={play} onStop={stop} />
       </main>
+      <AdBanner />
       <footer className="app-footer">
         © Carlos Delfino · <a href="mailto:consultoria@carlosdelfino.eti.br">consultoria@carlosdelfino.eti.br</a> · Licença CC BY-SA 4.0 · Projeto
         educacional, não afiliado à HP Inc.

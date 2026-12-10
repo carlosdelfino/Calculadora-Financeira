@@ -89,7 +89,12 @@ src/
 
 ## Segurança e operação
 
-- Aplicação 100 % estática: não há backend, autenticação, segredos nem coleta de dados.
+- Aplicação 100 % estática: não há backend, autenticação ou segredos.
+- Telemetria e publicidade (mesmas do site Jekyll): Google Analytics `gtag.js`
+  (`UA-21710445-1`) e Google AdSense (`ca-pub-1710447158146560`, bloco
+  horizontal responsivo no rodapé via `AdBanner`). Ambos carregam scripts de
+  terceiros somente no navegador do usuário; bloqueadores apenas desativam o
+  anúncio, sem afetar a calculadora.
 - O avaliador de fórmulas não usa `eval`/`Function`; aceita apenas a gramática documentada.
 - O texto do editor é salvo somente no `localStorage` do navegador do usuário.
 - O workflow usa o `GITHUB_TOKEN` com permissão mínima `contents: write`.
@@ -104,6 +109,7 @@ src/
 | Data | Versão | Descrição |
 |---|---|---|
 | 2026-12-10 | 0.1.0 | Versão inicial: motor HP-12C, visor gráfico, editor LaTeX, catálogo de fórmulas e deploy em gh-pages |
+| 2026-12-10 | 0.1.1 | Google AdSense e Google Analytics portados do site Jekyll |
 
 ## Autor
 

@@ -1,7 +1,7 @@
 {
   "name": "calculadora-financeira",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Calculadora financeira educacional inspirada na HP-12C com visor gráfico e fórmulas em MathJax.",
   "author": "Carlos Delfino <consultoria@carlosdelfino.eti.br>",
   "license": "CC-BY-SA-4.0",

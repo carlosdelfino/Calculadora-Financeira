@@ -34,5 +34,6 @@ Antes de concluir uma mudança: `npm test` e `npm run build` devem passar.
 | Data | Versão | Descrição |
 |---|---|---|
 | 2026-12-10 | 0.1.0 | Instruções iniciais |
+| 2026-12-10 | 0.1.1 | AdSense/Analytics: IDs fixos em `index.html` e `src/ui/components/ads/AdBanner.tsx` |
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&animation=twinkling)

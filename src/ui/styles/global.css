@@ -47,6 +47,13 @@ code { background: rgba(0, 0, 0, 0.35); padding: 0 4px; border-radius: 4px; colo
 .app-footer { margin-top: 28px; text-align: center; color: var(--color-text-muted); font-size: 0.85rem; }
 @media (max-width: 1180px) { .app-main { grid-template-columns: 1fr; } }
 
+/* ------------------------------------------------------- Google AdSense */
+/* Mesmas medidas do layout "horizontal" de _data/ads.yml do site Jekyll. */
+.adsh { display: flex; justify-content: center; margin: 24px 0 8px; min-height: 60px; }
+.adsh .responsive-ads { width: 728px; height: 90px; max-width: 100%; }
+@media (min-width: 520px) and (max-width: 727px) { .adsh .responsive-ads { width: 468px; height: 60px; } }
+@media (max-width: 519px) { .adsh .responsive-ads { width: 320px; height: 60px; } }
+
 /* ---------------------------------------------------------------- Combobox */
 .formula-selector { display: flex; flex-direction: column; gap: 4px; min-width: min(520px, 100%); color: var(--color-link); font-weight: 600; font-size: 0.9rem; }
 .formula-selector select {

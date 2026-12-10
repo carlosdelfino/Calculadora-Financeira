@@ -41,6 +41,7 @@ calculadora, PRICE/YTM, contas de usuário e backend.
 | RF-08 | Combobox de fórmulas: ao selecionar, a fórmula aparece no visor e é anexada ao editor; o id fica no hash da URL (`#vpl-npv`). | Verificação visual. | manual |
 | RF-09 | Painel lateral com explicação MathJax e botões "Transportar" e "Executar exemplo" (reprodução animada cancelável com destaque da tecla). | Exemplo da Tabela Price termina com visor `-976,07`. | manual (Playwright) |
 | RF-10 | Build e deploy por GitHub Actions: `npm ci`, `npm test`, `npm run build` (base `/<repo>/`) e publicação de `dist/` no branch `gh-pages`. | Workflow verde e site acessível em GitHub Pages. | CI |
+| RF-11 | Google AdSense e Analytics portados do site Jekyll: loader `adsbygoogle.js` (client `ca-pub-1710447158146560`) no `<head>`, bloco horizontal responsivo 728x90/468x60 (slot `7597186332`) no rodapé e `gtag.js` com a propriedade `UA-21710445-1`. | Scripts presentes no `index.html` gerado; unidade renderizada sem quebrar a página (falha de bloqueador logada). | manual |
 
 ## Requisitos não funcionais
 
@@ -64,5 +65,6 @@ calculadora, PRICE/YTM, contas de usuário e backend.
 | Data | Versão | Descrição |
 |---|---|---|
 | 2026-12-10 | 0.1.0 | Requisitos iniciais (RF-01 a RF-10, RNF-01 a RNF-06) |
+| 2026-12-10 | 0.1.1 | RF-11: AdSense e Google Analytics portados do site Jekyll |
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&animation=twinkling)
