@@ -1,0 +1,54 @@
+# Build, testes e publicação da Calculadora Financeira no GitHub Pages.
+# Compila o app Vite e envia o conteúdo de dist/ para o branch gh-pages.
+#
+# Author:  Carlos Delfino
+# Email:   consultoria@carlosdelfino.eti.br
+# WhatsApp: +55 (85) 98520-5490
+name: Build e deploy (gh-pages)
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+# Necessário para o GITHUB_TOKEN publicar no branch gh-pages (menor privilégio suficiente).
+permissions:
+  contents: write
+
+concurrency:
+  group: gh-pages
+  cancel-in-progress: true
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Testes (Vitest)
+        run: npm test
+
+      - name: Build (tsc + vite)
+        run: npm run build
+        env:
+          # Caminho base = nome do repositório (https://<usuario>.github.io/<repo>/)
+          VITE_BASE: /${{ github.event.repository.name }}/
+
+      - name: Publicar dist/ no branch gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: gh-pages
+          force_orphan: true
+          commit_message: 'deploy: ${{ github.sha }}'

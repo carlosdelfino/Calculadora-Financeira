@@ -1,0 +1,39 @@
+{
+  "name": "calculadora-financeira",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Calculadora financeira educacional inspirada na HP-12C com visor gráfico e fórmulas em MathJax.",
+  "author": "Carlos Delfino <consultoria@carlosdelfino.eti.br>",
+  "license": "CC-BY-SA-4.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -b"
+  },
+  "dependencies": {
+    "better-react-mathjax": "3.0.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "typescript": "6.0.3",
+    "vite": "8.4.1",
+    "vitest": "5.1.2"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/carlosdelfino/Calculadora-Financeira.git"
+  },
+  "homepage": "https://carlosdelfino.github.io/Calculadora-Financeira/"
+}
